@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="pt-br">
+    <title>Início</title>
+</head>
+<body>
+<main>
+    <section class="hero text-white text-center py-5" 
+             style="background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); 
+                    background-size: cover; background-position: center; min-height: 90vh; display: flex; align-items: center;">
+        <div class="container">
+            <h1 class="display-3 fw-bold" style="color: #ffbb00;">Power Fitness</h1>
+            <p class="lead fs-3">A academia mais completa de Cerro Corá</p>
+            <p class="fs-4 mb-4">Treine sem limite. Resultados reais. Preço justo.</p>
+            <a href="https://wa.me/5584996420652" target="_blank" class="btn btn-lg px-5 py-3 fw-bold"
+               style="background-color: #ffbb00; color: black;">
+                Matricule-se aqui!
+            </a>
+        </div>
+    </section>
+
+ <section class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Nossos Planos</h2>
+        <div class="row g-4 justify-content-center">
+            <section id="planos" class="container my-5"> 
+   </section>
+            
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 text-center">
+                    <div class="card-header text-white py-4" style="background-color: #eba308; border: none;">
+                        <h4 class="mb-0">MENSAL</h4>
+                    </div>
+                    <div class="card-body py-4" style="background-color: #2b2b2b; color: white;">
+                        <h3 style="color: #ffbb00; font-size: 2.5rem;">R$ 60,00*</h3>
+                        <p class="small text-warning">*R$ 55,00 em espécie</p>
+                        <ul class="list-unstyled mt-4">
+                            <li>Musculação livre</li>
+                            <li>Sorteios mensais</li>
+                        </ul>
+                        <a href="#cadastro" class="btn btn-outline-warning mt-3">Matricular</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 text-center">
+                    <div class="card-header text-white py-4" style="background-color: #d49206; border: none;">
+                        <h4 class="mb-0">TRIMESTRAL</h4>
+                    </div>
+                    <div class="card-body py-4" style="background-color: #2b2b2b; color: white;">
+                        <h3 style="color: #ffbb00; font-size: 2.5rem;">R$ 171,00</h3>
+                        <p class="small text-secondary">Equivale a R$ 57,00/mês</p>
+                        <ul class="list-unstyled mt-4">
+                            <li>Musculação livre</li>
+                            <li>Acesso total</li>
+                        </ul>
+                        <a href="#cadastro" class="btn btn-outline-warning mt-3">Matricular</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 shadow border-0 text-center border-warning" style="border-width: 2px !important;">
+                    <div class="card-header text-white py-4" style="background-color: #ffbb00; border: none;">
+                        <h4 class="mb-0" style="color: black;">SEMESTRAL</h4>
+                    </div>
+                    <div class="card-body py-4" style="background-color: #1a1a1a; color: white;">
+                        <span class="badge bg-danger mb-2">MAIS POPULAR</span>
+                        <h3 style="color: #ffbb00; font-size: 2.5rem;">R$ 330,00</h3>
+                        <p class="small text-secondary">Equivale a R$ 55,00/mês</p>
+                        <ul class="list-unstyled mt-4">
+                            <li>Musculação livre</li>
+                            <li>Treino sem limites</li>
+                        </ul>
+                        <a href="#cadastro" class="btn btn-warning mt-3 fw-bold">Matricular</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mt-4">
+                <div class="card h-100 shadow border-0 text-center">
+                    <div class="card-header text-white py-4" style="background-color: #b87f04; border: none;">
+                        <h4 class="mb-0">ANUAL</h4>
+                    </div>
+                    <div class="card-body py-4" style="background-color: #2b2b2b; color: white;">
+                        <h3 style="color: #ffbb00; font-size: 2.5rem;">R$ 600,00</h3>
+                        <p class="small text-secondary">Equivale a R$ 50,00/mês</p>
+                        <ul class="list-unstyled mt-4">
+                            <li>Melhor Custo-Benefício</li>
+                            <li>Resultados Garantidos</li>
+                        </ul>
+                        <a href="#cadastro" class="btn btn-outline-warning mt-3">Matricular</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mt-4">
+                <div class="card h-100 shadow border-0 text-center">
+                    <div class="card-header text-white py-4" style="background-color: #8a6003; border: none;">
+                        <h4 class="mb-0">DIÁRIA</h4>
+                    </div>
+                    <div class="card-body py-4" style="background-color: #2b2b2b; color: white;">
+                        <h3 style="color: #ffbb00; font-size: 2.5rem;">R$ 10,00</h3>
+                        <ul class="list-unstyled mt-4">
+                            <li>Treino único</li>
+                            <li>Sem compromisso</li>
+                        </ul>
+                        <a href="#cadastro" class="btn btn-outline-warning mt-3">Pagar Diária</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contato" style="background-color: #ffbb00;" class="py-5 text-center text-black">
+       <div class="container">
+    <h2 class="mb-4 fw-bold">Dúvidas? Fale com a gente!</h2>
+    <a href="https://wa.me/5584996420652" target="_blank" class="btn btn-dark btn-lg px-4">
+        <i class="fab fa-whatsapp me-2"></i> Chamar no WhatsApp
+    </a>
+</div>
+    </section>
+</main>
+</body>
+</html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title th:text="${title} + ' | Power Fitness'">Power Fitness</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="/">Power Fitness</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="/">Home</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="#planos">Planos</a>
+    </li>
+    <li class="nav-item">
+    <a class="nav-link" href="#contato">Contato</a>
+</li>
+</ul>
+                <a href="/matricula" class="btn btn-danger ms-3"
+           style="background-color: rgb(255, 187, 0); color: black;">Conheça-nos</a>
+        </div>
+    </nav>
+
+    <!-- Conteúdo principal -->
+    <main class="flex-grow-1" th:fragment="content">
+        <!-- Aqui vai o conteúdo de cada página -->
+    </main>
+<section id="cadastro" class="py-5 bg-dark text-white">
+    <div class="container">
+        <h2 class="text-center mb-4" style="color: #ffbb00;">Ficha de Matrícula</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form action="/salvar-aluno" method="POST" class="p-4 border border-warning rounded">
+                    <div class="mb-3">
+                        <label class="form-label">Nome Completo</label>
+                        <input type="text" name="nome" class="form-control" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">CPF</label>
+                        <input type="text" name="cpf" class="form-control" placeholder="000.000.000-00" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Telefone (WhatsApp)</label>
+                        <input type="text" name="telefone" class="form-control" placeholder="(84) 99999-9999" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Plano Desejado</label>
+                        <select name="plano" class="form-select">
+                            <option value="Mensal">Mensal</option>
+                            <option value="Trimestral">Trimestral</option>
+                            <option value="Semestral">Semestral</option>
+                            <option value="Anual">Anual</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-warning w-100 fw-bold">Finalizar Matrícula</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Power Fitness</h5>
+                    <p>Transforme seu corpo e sua mente. Treine com quem entende!</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Horários</h5>
+                    <p>Seg a Sex: 6h às 22h<br>Sáb: 8h às 14h<br>Dom: Fechado</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Redes Sociais</h5>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                    <a href="#" class="text-white"><i class="fab fa-whatsapp fa-2x"></i></a>
+                </div>
+            </div>
+            <hr class="bg-light">
+            <p class="text-center mb-0">&copy; 2026 Power Fitness - Cerro Corá/RN</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+<div class="row mt-4">
+    <div class="col text-center">
+        <hr class="bg-secondary mb-4" style="opacity: 0.2;">
+        <a href="/alunos" class="text-secondary" style="text-decoration: none; font-size: 0.8rem;">
+            <i class="fas fa-user-shield"></i> Painel Administrativo
+        </a>
+    </div>
+</div>

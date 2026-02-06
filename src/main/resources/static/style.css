@@ -1,0 +1,12 @@
+:root {
+  --power-yellow: blue; /* teste de cor */
+}
+
+.text-power {
+  color: var(--power-yellow) !important;
+}
+
+.btn-power {
+  background-color: var(--power-yellow) !important;
+  color: #000;
+}
